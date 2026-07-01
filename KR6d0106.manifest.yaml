@@ -1,0 +1,186 @@
+canonical_identifier: bkk:krp/KR6d0106/v1
+canonical_location: https://kanripo.org/bkk/KR6d0106/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 不退轉法輪經
+  identifiers:
+    alt_id:
+    - T09n0267
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T09/T09n0267.xml
+    old_id: T09n0267
+  edition:
+    short: bkk
+editions:
+- short: 元
+  label: 元
+  source_xml_id: wit1
+- short: 明
+  label: 明
+  source_xml_id: wit2
+- short: 宋
+  label: 宋
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit5
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit6
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0106_000.yaml, hash: 'sha256:b091f46fc70dc5f0d3a24a36a2b62f33cd6b755af26a7cf692c449783e922d6a'}
+  - {seq: 1, filename: KR6d0106_001.yaml, hash: 'sha256:e380838804daa2d8970718b5285b891ce0721cda3b44c981c46bfb991c31a1c0'}
+  - {seq: 2, filename: KR6d0106_002.yaml, hash: 'sha256:77f2c55a0d673ca3ae360276f12faa1de434d9e7108461ec7c4fdadc37408dda'}
+  - {seq: 3, filename: KR6d0106_003.yaml, hash: 'sha256:4d3e01365943f6339a7ea4a200556386dfb8122ee3a01b23d3214d7705733059'}
+  - {seq: 4, filename: KR6d0106_004.yaml, hash: 'sha256:249cefe7afeb2a91c6f8ad0f4de4a388fc7e4f5f37043bffce6b3f34df3d9254'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6d0106_001.markers.yaml, hash: 'sha256:1858bc884a461b6b0f7f8fa8a45ae667f818ca046df9d491e8dfa6e9a427aa59'}
+  - {seq: 2, role: markers, filename: assets/KR6d0106_002.markers.yaml, hash: 'sha256:71f0e45e438b30ef034ebe328a6a74c9010fa91f3c52c5e26a4cb381e03e7e2a'}
+  - {seq: 3, role: markers, filename: assets/KR6d0106_003.markers.yaml, hash: 'sha256:67060b6b3a1955f56d531f9b9ca6d078d5817929a01a3c4a2629d01e049b4ad6'}
+  - {seq: 4, role: markers, filename: assets/KR6d0106_004.markers.yaml, hash: 'sha256:b1ae53f715d642b885077b8b14d4f8dc7656b0ea5b1438204367af8d8a8a7f2f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0106_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7297
+  label: 不退轉法輪經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0106_T_001-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 序品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0106_T_001-mulu-2
+    span:
+    - body
+    - 5404
+    - 5404
+  label: 2 信行品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0106_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 9424
+  label: 不退轉法輪經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0106_T_002-mulu-1
+    span:
+    - body
+    - 2365
+    - 2365
+  label: 3 聲聞辟支佛品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0106_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 7729
+  label: 不退轉法輪經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0106_T_003-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 4 重釋二乘相品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0106_T_003-mulu-2
+    span:
+    - body
+    - 1459
+    - 1459
+  label: 5 除想品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0106_T_003-mulu-3
+    span:
+    - body
+    - 5115
+    - 5115
+  label: 6 降魔品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0106_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 9264
+  label: 不退轉法輪經卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0106_T_004-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 7 受記品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0106_T_004-mulu-2
+    span:
+    - body
+    - 3500
+    - 3500
+  label: 8 現見品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0106_T_004-mulu-3
+    span:
+    - body
+    - 4723
+    - 4723
+  label: 9 安養國品
+  type: mulu
+  level: 1
+hash: sha256:2c0e993ffdd7cf8f8a8c9ae989362f75d7838758adafb1ce48b424a441bab33f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

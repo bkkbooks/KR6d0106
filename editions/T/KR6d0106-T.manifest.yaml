@@ -1,0 +1,164 @@
+canonical_identifier: bkk:krp/KR6d0106/T/v1
+canonical_location: https://kanripo.org/bkk/KR6d0106/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 不退轉法輪經
+  identifiers:
+    krp: KR6d0106
+    cbeta: T09n0267
+    cbeta_old_id: T09n0267
+    authorityid: CA0000361
+    json_key: T0267
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T09/T09n0267.xml
+    old_id: T09n0267
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0106_000-T.yaml, hash: 'sha256:b091f46fc70dc5f0d3a24a36a2b62f33cd6b755af26a7cf692c449783e922d6a'}
+  - {seq: 1, filename: KR6d0106_001-T.yaml, hash: 'sha256:600b9e7aaef5224ac8d9a9cdd64079630669ebfd115d1f38f801bd8f9ec1ab62'}
+  - {seq: 2, filename: KR6d0106_002-T.yaml, hash: 'sha256:0eb0f89ead6cabe4e74249a0f1efcc24b89fe9cb915d500306c8e3bb364770b4'}
+  - {seq: 3, filename: KR6d0106_003-T.yaml, hash: 'sha256:003a8670ddc2fe70bf7d0c96095aab8d44ade658c1176f8099bea8ca353e66f0'}
+  - {seq: 4, filename: KR6d0106_004-T.yaml, hash: 'sha256:79a59411f9d31284f1d891d2127869f34260fbd7f1b79c4f433dab537054ae5c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0106_000-T.markers.yaml, hash: 'sha256:cf1461265d9b6b7da09580a26ec3f9ee64b8fcfa553854e3c9283704a815befa'}
+  - {seq: 1, role: markers, filename: assets/KR6d0106_001-T.markers.yaml, hash: 'sha256:af1997038e51d640ecc95610e35387a0214b63e0727b6f58047feb95e10f430b'}
+  - {seq: 2, role: markers, filename: assets/KR6d0106_002-T.markers.yaml, hash: 'sha256:d4c33b374a13f45e9119105c9ae040bd7522a732025516ee220ca348b776d9d6'}
+  - {seq: 3, role: markers, filename: assets/KR6d0106_003-T.markers.yaml, hash: 'sha256:0690746298040f1b2049dbb9b2bd4313ba55082a9f18e2859c65dbf0dc1cdeee'}
+  - {seq: 4, role: markers, filename: assets/KR6d0106_004-T.markers.yaml, hash: 'sha256:5fea64b221cdc2f4112c4966c35c007323b7234860ac886dbf1eacdbac693479'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0106_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7297
+  label: 不退轉法輪經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0106_T_001-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 序品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0106_T_001-mulu-2
+    span:
+    - body
+    - 5404
+    - 5404
+  label: 2 信行品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0106_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 9424
+  label: 不退轉法輪經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0106_T_002-mulu-1
+    span:
+    - body
+    - 2365
+    - 2365
+  label: 3 聲聞辟支佛品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0106_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 7729
+  label: 不退轉法輪經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0106_T_003-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 4 重釋二乘相品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0106_T_003-mulu-2
+    span:
+    - body
+    - 1459
+    - 1459
+  label: 5 除想品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0106_T_003-mulu-3
+    span:
+    - body
+    - 5115
+    - 5115
+  label: 6 降魔品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0106_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 9264
+  label: 不退轉法輪經卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0106_T_004-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 7 受記品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0106_T_004-mulu-2
+    span:
+    - body
+    - 3500
+    - 3500
+  label: 8 現見品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0106_T_004-mulu-3
+    span:
+    - body
+    - 4723
+    - 4723
+  label: 9 安養國品
+  type: mulu
+  level: 1
+hash: sha256:5205324a3371fdad1dcc49910a1bed4f20c0a17dae417e53d338d60cf2a1dbe3
